@@ -7,5 +7,7 @@ WEB 동영상 강의 [WEBn - 생활코딩](https://opentutorials.org/course/3084
 
 
 [HTML/CSS/JS]( https://github.com/cba-sungrak/study/wiki/HTML---CSS---JS)
+
 [MySQL]( https://github.com/cba-sungrak/study/wiki/MySQL)
+
 [파이썬 장고 ]( https://github.com/cba-sungrak/study/wiki/%ED%8C%8C%EC%9D%B4%EC%8D%AC---%EC%9E%A5%EA%B3%A0) 
